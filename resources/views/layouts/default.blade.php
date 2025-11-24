@@ -22,7 +22,7 @@
         @include('parts.content-header')
         <div class="app-content">
             <div class="container-fluid">
-                @yield('content')
+                   @yield('content')
             </div>
         </div>
     </main>
